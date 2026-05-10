@@ -6,6 +6,7 @@
 A high-performance, modular Stripe integration for WHMCS. Unlike monolithic gateways, this suite uses an individual driver architecture to provide strict isolation for every payment method, ensuring a clean and professional checkout experience.
 
 🚀 Features
+
 Modular Individual Drivers: Each payment method (Credit Card, WeChat Pay, Alipay, etc.) is its own independent gateway in WHMCS. 🧩
 
 Strict Isolation: Prevents "method pollution"—users only see the specific interface for the method they selected. 🔒
@@ -17,6 +18,7 @@ Universal Webhook: One single webhook endpoint handles callbacks for all drivers
 Global Support: Specialized logic for WeChat Pay (web-client rendering), Alipay, Revolut, and Amazon Pay. 🌍
 
 📂 Installation
+
 Upload: Move the modules folder to your WHMCS root directory.
 
 Activate: In WHMCS Admin, go to System Settings > Payment Gateways and activate the specific drivers you need (e.g., Stripe - Credit Card).
